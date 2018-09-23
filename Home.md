@@ -1,5 +1,6 @@
 # GATHERING PERTINENT INFORMATION
 ## AQUATIC WEED HARVESTER
 ### The lakes around us are polluted by many aquatic weeds. To overcome this problem, the technology has designed some machines which can clean the lake. These machines are called aquatic weed harvesters.Aquatic weed harvesters are hydraulically driven with reciprocating knives mounted on the harvesting head to cut the aquatic vegetation. The vegetation is then transferred onto the conveyer system located on the closed deck barge. The storage conveyers are gradually filled up with tightly packed plants and this harvested biomass is then transferred to the shoreline or into a dump truck via a shore conveyer.
-![](https://www.weedooboats.com/wp-content/uploads/2015/12/IMG_9024.jpg)
-
+### An aquatic weed harvester, also known as a water mower,mowing boat and weed cutting boat, is an aquatic machine specifically designed for inland watercourse management to cut and harvest underwater weeds, reeds and other aquatic plant life. The action of removing aquatic plant life in such a manner has been referred to as "aquatic harvesting".
+![](http://www.seaboats.net/img/?syscmd=picoverlay&picID=1305595&text=&col=ff0000&angle=25&size=18&loc=??SysInfo(SiteID)?&font=Verdana&flags=4&quality=90&spacing=0&resizeTo=400)                                  
+![](http://www.seaboats.net/content.asp?syscmd=picoverlay&picid=1305596&resizeTo=555&quality=80&prdID=1408506)
