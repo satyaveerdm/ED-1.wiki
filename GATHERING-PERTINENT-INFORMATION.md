@@ -7,17 +7,6 @@
 
 |Product and no.|Functions|Cost|Dimensions|Mechanisms involved|Components |What machine cannot perform?|
 |:--------------|---------|----|----------|-------------------|-----------|----------------------------|
-|1. Weedo 
- T-1305 	|Cuts and collects the weed.| Also acts as a conveyer.	Rs. 3200000	Height: 5 ft
-Width: 7 feet
-Length: 15 ft
-Weight: 471-517kg	Runs on lithium/solar battery systems. Hydraulic systems involved	Motors, axels, blades, pullers, bearings, hydraulic arms, conveyer belts.	  This machine is not automatic.
-2. Weedo compact boat	Boom lowers and cuts the weed of 5 feet depth.	Rs. 1200000	Height: 11 ft
-Width: 8 ft
-Length: 22 ft
-Weight:1202kg
-Diesel weight:1224kg 	Movement is through turbines and forward motion of the boat cuts the weeds and collects it.	Motors, cutting tools, pulleys.	This machine does not have a conveyer.
-3. Keda cutter and dredger.	Cuts the floating weed and conveys it to the storage cell.	Rs. 3200000	Weight:30t
-Height:8 feet
-Width:5 feet
-Length:18 feet	Sucks the floating wastes from the water body. 	Motors, vaccum suckers, conveyer belts.	Cannot collect the waste from the inner depth.
+|1. Weedo T-1305 |Cuts and collects the weed. Also acts as a conveyer.|Rs. 3200000|Height: 5 ft Width: 7 feet Length: 15 ft Weight: 471-517kg| Runs on lithium/solar battery systems. Hydraulic systems involved|	Motors, axels, blades, pullers, bearings, hydraulic arms, conveyer belts.| This machine is not automatic.|
+|2. Weedo compact boat|	Boom lowers and cuts the weed of 5 feet depth.|	Rs. 1200000| Height: 11 ft Width: 8 ft Length: 22 ft Weight:1202kg Diesel weight:1224kg |	Movement is through turbines and forward motion of the boat cuts the weeds and collects it.| Motors, cutting tools, pulleys.| This machine does not have a conveyer.|
+|3. Keda cutter and dredger.| Cuts the floating weed and conveys it to the storage cell.| Rs. 3200000|	Weight:30t Height:8 feet Width:5 feet Length:18 feet| Sucks the floating wastes from the water body.| Motors, vaccum suckers, conveyer belts.| Cannot collect the waste from the inner depth.|
