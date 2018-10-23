@@ -1,6 +1,6 @@
 # TEMPLATE FOR PROBLEM DEFINITION
 ### 
-1.	Designers: Satyaveer, Manju, Sharanappa, Vijay.
+1.	Designers: Satyaveer, Sharanappa, Vijay.
 2.	Clients: Prof. Kaushik
 3.	Users: 
 4.	Need statement: Unkal lake in hubli is suffering from various pollution issues. Hubballi-Dharwad Municipal Corporation is looking for a robot which automatically sails through and cleans the lake.
