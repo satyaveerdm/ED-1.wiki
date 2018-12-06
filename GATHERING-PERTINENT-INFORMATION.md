@@ -15,8 +15,13 @@
 REFERENCES:
 
 1.http://www.hydrotechnik-luebeck.de/en/aeration/deep-water-aeration/
+
 2.https://naturalake.com/product/natures-blend/
+
 3.https://canadianpond.ca/product/bacterius-concentrated-liquid-aquatic-dye/
+
 4.https://www.researchgate.net/publication/268471526_Aquatic_multi-robot_system_for_lake_cleaning
+
 5.http://www.araa.asn.au/acra/acra2009/papers/pap155s1.pdf
+
 6.https://www.youtube.com/watch?v=j49T4-yNe80
